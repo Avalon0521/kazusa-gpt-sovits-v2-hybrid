@@ -4,7 +4,14 @@
 
 ## 下载
 
-从 [v1.0.0 Release](../../releases/tag/v1.0.0) 下载两份权重和校验文件。
+两份权重位于 [`weights/`](weights/) 并通过 Git LFS 跟踪。先安装 [Git LFS](https://git-lfs.com/)，再克隆私有仓库或在已有克隆中执行以下命令下载权重。
+
+```bash
+git lfs install
+git lfs pull
+```
+
+也可从 [v1.0.0 Release](../../releases/tag/v1.0.0) 直接下载两份权重。两处的文件内容一致，可用 [SHA256SUMS.txt](weights/SHA256SUMS.txt) 校验。
 
 | 文件 | 用途 |
 | --- | --- |

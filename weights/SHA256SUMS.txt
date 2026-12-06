@@ -1,0 +1,2 @@
+7c37d9b125b1f86acb75330e51ffd1cbc2a55c9a4d075e9fde6d5aadb89d0df8  kazusa-gpt-round1.ckpt
+22cf06b695bb2159ecdeaaeba019fdf7884db785c9f8413317b1472dfa2bcb32  kazusa-sovits-round2.pth
